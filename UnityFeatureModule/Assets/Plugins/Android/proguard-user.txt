@@ -50,3 +50,4 @@
 -keep class com.facebook.gamingservices.cloudgaming.** { *; }
 -keepclassmembers class * extends java.lang.Enum { *; }
 -keep class com.yasirkula.unity.* { *; }
+-keep class com.android.billingclient.** { *; }

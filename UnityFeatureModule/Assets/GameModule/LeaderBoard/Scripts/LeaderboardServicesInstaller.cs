@@ -1,6 +1,9 @@
 ﻿namespace GameModule.LeaderBoard.Scripts
 {
+#if FIREBASE_LEADERBOARD
+
     using FirebaseAuthentication.FirebaseApp;
+#endif
     using Zenject;
 
     public class LeaderboardServicesInstaller : Installer<LeaderboardServicesInstaller>
